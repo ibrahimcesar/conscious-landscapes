@@ -1,5 +1,12 @@
 # Conscious Landscapes
 
+<div align="right">
+
+_"What is the geometry of being a bat?"_  
+_— after Thomas Nagel_
+
+</div>
+
 Exploratory computational investigations into the geometry of conscious states, bridging Integrated Information Theory, category theory, and information geometry.
 
 Built in Rust for performance-critical calculations and type-driven categorical guarantees.
